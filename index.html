@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>priyanshu (king) ♡</title>
+  <meta name="description" content="Portfolio of Priyanshu — Software & Automation Engineer. King (OPM) themed, paper-textured, manga-inspired design.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- King Engine overlays -->
+  <div id="king-vignette"></div>
+  <div id="king-watermark">ドドドドド</div>
+
+  <!-- Hero background: King's face, large and dramatic -->
+  <div class="hero-bg-art" aria-hidden="true">
+    <img src="1c8565c62ed188ea6bc16a7085ab7753.jpg" alt="" class="hero-bg-img">
+  </div>
+
+  <div id="site-wrapper">
+    <!-- Nav -->
+    <header id="main-header">
+      <a href="#" class="logo-link" id="king-trigger-heart">
+        <span class="logo-name">priyanshu</span>
+      </a>
+      <nav class="header-nav">
+        <ul class="nav-tabs">
+          <li><button class="tab-btn active" data-tab="about">about</button></li>
+          <li><button class="tab-btn" data-tab="experience">experience</button></li>
+          <li><button class="tab-btn" data-tab="projects">projects</button></li>
+          <li><button class="tab-btn" data-tab="skills">skills</button></li>
+          <li><button class="tab-btn" data-tab="achievements">achievements</button></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="app-container">
+
+      <!-- ═══════════ ABOUT TAB ═══════════ -->
+      <section id="about-tab" class="tab-content active-content">
+        <div class="about-layout">
+          <!-- Circular profile avatar -->
+          <div class="about-avatar-wrap">
+            <div class="avatar-ring">
+              <img src="profile-photo.png" alt="King — S-Class Rank 7" class="avatar-img">
+            </div>
+            <p class="avatar-label">S-CLASS · RANK #7</p>
+          </div>
+          <!-- Right: Text content -->
+          <div class="about-text-panel">
+            <h1 class="about-name">Priyanshu</h1>
+            <p class="about-subtitle">Software & Automation Engineer</p>
+            <div class="about-line"></div>
+            <p class="about-bio" id="profile-bio"></p>
+
+            <blockquote class="king-quote">
+              <p id="profile-quote"></p>
+              <footer>— King, S-Class Hero Rank #7</footer>
+            </blockquote>
+
+            <div class="about-actions">
+              <a href="resume.pdf" class="action-btn primary" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Download Resume
+              </a>
+              <button id="king-engine-btn" class="action-btn engine-btn">
+                ⚡ Start King Engine
+              </button>
+            </div>
+
+            <div class="contact-strip">
+              <a href="mailto:priyanshu.connect.dev@gmail.com" class="contact-link" id="profile-email">priyanshu.connect.dev@gmail.com</a>
+              <span class="contact-sep">·</span>
+              <a href="https://github.com/prajexec" class="contact-link" target="_blank" id="profile-github">GitHub</a>
+              <span class="contact-sep">·</span>
+              <a href="https://linkedin.com/in/priyexec" class="contact-link" target="_blank" id="profile-linkedin">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ EXPERIENCE TAB ═══════════ -->
+      <section id="experience-tab" class="tab-content">
+        <div class="section-header-row">
+          <h2 class="section-title">Experience</h2>
+          <span class="section-label">field deployments</span>
+        </div>
+        <div id="timeline-container" class="timeline"></div>
+      </section>
+
+      <!-- ═══════════ PROJECTS TAB ═══════════ -->
+      <section id="projects-tab" class="tab-content">
+        <div class="section-header-row">
+          <h2 class="section-title">Projects</h2>
+          <span class="section-label">built for scale</span>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <!-- ═══════════ SKILLS TAB ═══════════ -->
+      <section id="skills-tab" class="tab-content">
+        <div class="section-header-row">
+          <h2 class="section-title">Skills</h2>
+          <span class="section-label">the arsenal</span>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+        <div class="edu-block">
+          <h3 class="edu-heading">Education</h3>
+          <div id="education-container"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════ ACHIEVEMENTS TAB ═══════════ -->
+      <section id="achievements-tab" class="tab-content">
+        <div class="section-header-row">
+          <h2 class="section-title">Achievements</h2>
+          <span class="section-label">commendations</span>
+        </div>
+        <div id="achievements-container" class="achievements-grid"></div>
+      </section>
+
+    </main>
+
+    <!-- Footer with floating King silhouette -->
+    <footer id="main-footer">
+      <div class="footer-text">
+        <p class="footer-copy">© 2026 Priyanshu · Built with the King Engine running</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
